@@ -101,7 +101,7 @@ const karwendelCamping: CampsiteConfig = {
       {
         title: "Wintercamping & Loipe",
         text: "Auch im Winter geöffnet: Die Langlaufloipe startet direkt am Platz, der Skiraum ist gleich nebenan.",
-        image: { src: `${IMG}/wintercamping.webp`, alt: "Wintercamping am Karwendel Camping vor verschneiten Bergen" },
+        image: { src: `${IMG}/wintercamping.webp`, alt: "Langlaufloipe am Achensee direkt beim Karwendel Camping" },
       },
       {
         title: "Kleine Blockhütten",
@@ -219,10 +219,10 @@ const karwendelCamping: CampsiteConfig = {
     tag: "Sommer & Winter",
     moreCount: 40,
     images: [
-      { src: `${IMG}/galerie-terrasse.webp`, alt: "Sonnenterrasse mit Blick auf die Berge" },
+      { src: `${IMG}/galerie-terrasse.webp`, alt: "Das Achenseer Hüttendörfl am Karwendel Camping" },
       { src: `${IMG}/galerie-fewo-abend.webp`, alt: "Ferienwohnungen am Abend vor der Bergkulisse" },
-      { src: `${IMG}/galerie-schlafzimmer.webp`, alt: "Gemütliches Schlafzimmer mit Balkon" },
-      { src: `${IMG}/galerie-badezimmer.webp`, alt: "Modernes Badezimmer mit Bergblick" },
+      { src: `${IMG}/galerie-schlafzimmer.webp`, alt: "Schlafzimmer im Holzblockhaus am Karwendel Camping" },
+      { src: `${IMG}/galerie-badezimmer.webp`, alt: "Gemütliche Küche im Holzblockhaus am Karwendel Camping" },
     ],
   },
 
